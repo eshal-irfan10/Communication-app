@@ -1,0 +1,95 @@
+.lobby-page {
+  min-height: 100%;
+  padding: 2rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.lobby-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 2.5rem;
+}
+
+.lobby-header h1 {
+  font-size: 1.5rem;
+}
+
+.lobby-header .user-info {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.create-room,
+.join-room {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+  display: flex;
+  gap: 0.75rem;
+}
+
+.create-room {
+  margin-bottom: 1rem;
+}
+
+.join-room {
+  margin-bottom: 2rem;
+}
+
+.create-room input,
+.join-room input {
+  flex: 1;
+}
+
+.room-list h2 {
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.room-grid {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.room-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: border-color 0.15s;
+}
+
+.room-card:hover {
+  border-color: var(--accent);
+}
+
+.room-card .room-name {
+  font-weight: 600;
+}
+
+.room-card .room-id {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-top: 0.15rem;
+}
+
+.empty-rooms {
+  color: var(--text-muted);
+  text-align: center;
+  padding: 3rem;
+  background: var(--surface);
+  border: 1px dashed var(--border);
+  border-radius: var(--radius);
+}

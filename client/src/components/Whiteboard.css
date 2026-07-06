@@ -1,0 +1,46 @@
+.whiteboard-panel {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: var(--surface);
+  border-left: 1px solid var(--border);
+}
+
+.whiteboard-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem;
+  border-bottom: 1px solid var(--border);
+  flex-wrap: wrap;
+}
+
+.whiteboard-toolbar input[type='color'] {
+  width: 36px;
+  height: 36px;
+  padding: 2px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  cursor: pointer;
+  background: var(--surface-2);
+}
+
+.whiteboard-toolbar input[type='range'] {
+  width: 80px;
+  accent-color: var(--accent);
+}
+
+.whiteboard-canvas-wrap {
+  flex: 1;
+  min-height: 0;
+  padding: 0.5rem;
+}
+
+.whiteboard-canvas-wrap canvas {
+  width: 100%;
+  height: 100%;
+  background: #fff;
+  border-radius: 8px;
+  cursor: crosshair;
+  touch-action: none;
+}
